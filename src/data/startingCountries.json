@@ -1,0 +1,62 @@
+{
+  "germany": {
+    "manpower": 250000,
+    "mobilization": 50,
+    "industrialCapacity": 120,
+    "divisions": 4
+  },
+  "france": {
+    "manpower": 200000,
+    "mobilization": 30,
+    "industrialCapacity": 100,
+    "divisions": 3
+  },
+  "united_kingdom": {
+    "manpower": 180000,
+    "mobilization": 25,
+    "industrialCapacity": 90,
+    "divisions": 3
+  },
+  "soviet_union": {
+    "manpower": 400000,
+    "mobilization": 35,
+    "industrialCapacity": 150,
+    "divisions": 5
+  },
+  "poland": {
+    "manpower": 120000,
+    "mobilization": 40,
+    "industrialCapacity": 60,
+    "divisions": 3
+  },
+  "italy": {
+    "manpower": 150000,
+    "mobilization": 35,
+    "industrialCapacity": 70,
+    "divisions": 3
+  },
+  "spain": {
+    "manpower": 100000,
+    "mobilization": 20,
+    "industrialCapacity": 50,
+    "divisions": 2
+  },
+  "czechoslovakia": {
+    "manpower": 80000,
+    "mobilization": 45,
+    "industrialCapacity": 55,
+    "divisions": 2
+  },
+  "romania": {
+    "manpower": 70000,
+    "mobilization": 30,
+    "industrialCapacity": 40,
+    "divisions": 2
+  },
+  "hungary": {
+    "manpower": 60000,
+    "mobilization": 35,
+    "industrialCapacity": 35,
+    "divisions": 2
+  }
+}

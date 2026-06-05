@@ -1,0 +1,172 @@
+{
+  "luxembourg": [
+    "belgium",
+    "france",
+    "germany"
+  ],
+  "switzerland": [
+    "france",
+    "germany",
+    "italy"
+  ],
+  "spain": [
+    "france",
+    "portugal",
+    "andorra"
+  ],
+  "united_kingdom": [
+    "ireland",
+    "france"
+  ],
+  "estonia": [
+    "latvia",
+    "soviet_union"
+  ],
+  "latvia": [
+    "estonia",
+    "lithuania",
+    "poland",
+    "soviet_union"
+  ],
+  "lithuania": [
+    "latvia",
+    "germany",
+    "poland"
+  ],
+  "ireland": [
+    "united_kingdom"
+  ],
+  "belgium": [
+    "luxembourg",
+    "france",
+    "netherlands",
+    "germany"
+  ],
+  "france": [
+    "luxembourg",
+    "switzerland",
+    "spain",
+    "united_kingdom",
+    "belgium",
+    "turkey",
+    "germany",
+    "italy",
+    "soviet_union",
+    "andorra"
+  ],
+  "albania": [
+    "yugoslavia",
+    "greece"
+  ],
+  "portugal": [
+    "spain"
+  ],
+  "turkey": [
+    "france",
+    "bulgaria",
+    "soviet_union",
+    "greece"
+  ],
+  "netherlands": [
+    "belgium",
+    "germany"
+  ],
+  "norway": [
+    "sweden",
+    "finland"
+  ],
+  "bulgaria": [
+    "turkey",
+    "romania",
+    "yugoslavia",
+    "greece"
+  ],
+  "romania": [
+    "bulgaria",
+    "czechoslovakia",
+    "hungary",
+    "poland",
+    "yugoslavia",
+    "soviet_union"
+  ],
+  "czechoslovakia": [
+    "romania",
+    "hungary",
+    "germany",
+    "poland"
+  ],
+  "hungary": [
+    "romania",
+    "czechoslovakia",
+    "germany",
+    "yugoslavia"
+  ],
+  "germany": [
+    "luxembourg",
+    "switzerland",
+    "lithuania",
+    "belgium",
+    "france",
+    "netherlands",
+    "czechoslovakia",
+    "hungary",
+    "poland",
+    "denmark",
+    "yugoslavia",
+    "italy"
+  ],
+  "poland": [
+    "latvia",
+    "lithuania",
+    "romania",
+    "czechoslovakia",
+    "germany",
+    "soviet_union"
+  ],
+  "sweden": [
+    "norway",
+    "finland"
+  ],
+  "finland": [
+    "norway",
+    "sweden",
+    "soviet_union"
+  ],
+  "denmark": [
+    "germany"
+  ],
+  "yugoslavia": [
+    "albania",
+    "bulgaria",
+    "romania",
+    "hungary",
+    "germany",
+    "italy",
+    "greece"
+  ],
+  "italy": [
+    "switzerland",
+    "france",
+    "germany",
+    "yugoslavia"
+  ],
+  "soviet_union": [
+    "estonia",
+    "latvia",
+    "france",
+    "turkey",
+    "romania",
+    "poland",
+    "finland"
+  ],
+  "greece": [
+    "albania",
+    "turkey",
+    "bulgaria",
+    "yugoslavia"
+  ],
+  "andorra": [
+    "spain",
+    "france"
+  ]
+}

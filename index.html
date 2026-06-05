@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Europe 1938 — HOI-lite a</title>
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <h1>Europe 1938</h1>
+        <div class="header-info">
+          <span id="day-label">Day 1</span>
+          <button id="btn-next-day" class="btn btn-primary">Next Day</button>
+        </div>
+      </header>
+      <main class="main">
+        <section id="map-container" class="map-container">
+          <svg id="map-svg"></svg>
+          <div id="map-tooltip" class="tooltip hidden"></div>
+        </section>
+        <aside id="sidebar" class="sidebar"></aside>
+      </main>
+      <div id="victory-overlay" class="overlay hidden">
+        <div class="overlay-content">
+          <h2 id="victory-title">Victory!</h2>
+          <p id="victory-message"></p>
+          <button id="btn-restart" class="btn btn-primary">Restart</button>
+        </div>
+      </div>
+      <div id="start-overlay" class="overlay">
+        <div class="overlay-content">
+          <h2>Europe 1938</h2>
+          <p>Choose your nation</p>
+          <div id="nation-select" class="nation-select"></div>
+          <button id="btn-start" class="btn btn-primary" disabled>Start Game</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
