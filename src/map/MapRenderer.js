@@ -39,11 +39,35 @@ export class MapRenderer {
   }
 
   getCountryColor(countryId) {
-    if (countryId === 'france') return '#0000ff';
-    if (countryId === 'soviet_union') return '#8B0000';
-    if (countryId === 'italy') return '#006400';
+    if (countryId === 'france') return '#3971E4';
+    if (countryId === 'andorra') return '#D50E35';
+    if (countryId === 'switzerland') return '#E00505';
+    if (countryId === 'ireland') return '#70B57F';
+    if (countryId === 'greece') return '#8EBED6';
+    if (countryId === 'albania') return '#A32F2F';
+    if (countryId === 'lithuania') return '#B37B93';
+    if (countryId === 'latvia') return '#3A876E';
+    if (countryId === 'estonia') return '#75ACC9';
+    if (countryId === 'luxembourg') return '#41AFB3';
+    if (countryId === 'soviet_union') return '#7D0D18';
+    if (countryId === 'italy') return '#437F3F';
     if (countryId === 'germany') return '#333333';
-    if (countryId === 'belgium') return '#FFD700';
+    if (countryId === 'belgium') return '#C1AB08';
+    if (countryId === 'poland') return '#C55C6A';
+    if (countryId === 'czechoslovakia') return '#36A79C';
+    if (countryId === 'romania') return '#E0CB72';
+    if (countryId === 'yugoslavia') return '#48497E';
+    if (countryId === 'netherlands') return '#CB8A4A';
+    if (countryId === 'spain') return '#F2CD5E';
+    if (countryId === 'sweden') return '#2484F7';
+    if (countryId === 'finland') return '#CDD4E4';
+    if (countryId === 'portugal') return '#87BA8E';
+    if (countryId === 'denmark') return '#D27777';
+    if (countryId === 'norway') return '#6C8DBF';
+    if (countryId === 'hungary') return '#BC7E8E';
+    if (countryId === 'bulgaria') return '#339B00';
+    if (countryId === 'turkey') return '#ABBE98';
+    if (countryId === 'united_kingdom') return '#C9385D';
     if (!this.countryColors.has(countryId)) {
       this.countryColors.set(countryId, this.colorScale(this.countryColors.size));
     }
