@@ -39,6 +39,11 @@ export class MapRenderer {
   }
 
   getCountryColor(countryId) {
+    if (countryId === 'france') return '#0000ff';
+    if (countryId === 'soviet_union') return '#8B0000';
+    if (countryId === 'italy') return '#006400';
+    if (countryId === 'germany') return '#333333';
+    if (countryId === 'belgium') return '#FFD700';
     if (!this.countryColors.has(countryId)) {
       this.countryColors.set(countryId, this.colorScale(this.countryColors.size));
     }
